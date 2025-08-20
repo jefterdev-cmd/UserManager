@@ -1,0 +1,11 @@
+/Users/jefter/Documents/Lab/API/UserManagement/UserManagement.Domain/bin/Debug/net8.0/UserManagement.Domain.deps.json
+/Users/jefter/Documents/Lab/API/UserManagement/UserManagement.Domain/bin/Debug/net8.0/UserManagement.Domain.dll
+/Users/jefter/Documents/Lab/API/UserManagement/UserManagement.Domain/bin/Debug/net8.0/UserManagement.Domain.pdb
+/Users/jefter/Documents/Lab/API/UserManagement/UserManagement.Domain/obj/Debug/net8.0/UserManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jefter/Documents/Lab/API/UserManagement/UserManagement.Domain/obj/Debug/net8.0/UserManagement.Domain.AssemblyInfoInputs.cache
+/Users/jefter/Documents/Lab/API/UserManagement/UserManagement.Domain/obj/Debug/net8.0/UserManagement.Domain.AssemblyInfo.cs
+/Users/jefter/Documents/Lab/API/UserManagement/UserManagement.Domain/obj/Debug/net8.0/UserManagement.Domain.csproj.CoreCompileInputs.cache
+/Users/jefter/Documents/Lab/API/UserManagement/UserManagement.Domain/obj/Debug/net8.0/UserManagement.Domain.dll
+/Users/jefter/Documents/Lab/API/UserManagement/UserManagement.Domain/obj/Debug/net8.0/refint/UserManagement.Domain.dll
+/Users/jefter/Documents/Lab/API/UserManagement/UserManagement.Domain/obj/Debug/net8.0/UserManagement.Domain.pdb
+/Users/jefter/Documents/Lab/API/UserManagement/UserManagement.Domain/obj/Debug/net8.0/ref/UserManagement.Domain.dll

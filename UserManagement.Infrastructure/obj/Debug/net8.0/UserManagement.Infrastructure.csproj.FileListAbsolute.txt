@@ -1,0 +1,15 @@
+/Users/jefter/Documents/Lab/API/UserManagement/UserManagement.Infrastructure/obj/Debug/net8.0/UserManagement.Infrastructure.csproj.AssemblyReference.cache
+/Users/jefter/Documents/Lab/API/UserManagement/UserManagement.Infrastructure/obj/Debug/net8.0/UserManagement.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jefter/Documents/Lab/API/UserManagement/UserManagement.Infrastructure/obj/Debug/net8.0/UserManagement.Infrastructure.AssemblyInfoInputs.cache
+/Users/jefter/Documents/Lab/API/UserManagement/UserManagement.Infrastructure/obj/Debug/net8.0/UserManagement.Infrastructure.AssemblyInfo.cs
+/Users/jefter/Documents/Lab/API/UserManagement/UserManagement.Infrastructure/obj/Debug/net8.0/UserManagement.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/jefter/Documents/Lab/API/UserManagement/UserManagement.Infrastructure/bin/Debug/net8.0/UserManagement.Infrastructure.deps.json
+/Users/jefter/Documents/Lab/API/UserManagement/UserManagement.Infrastructure/bin/Debug/net8.0/UserManagement.Infrastructure.dll
+/Users/jefter/Documents/Lab/API/UserManagement/UserManagement.Infrastructure/bin/Debug/net8.0/UserManagement.Infrastructure.pdb
+/Users/jefter/Documents/Lab/API/UserManagement/UserManagement.Infrastructure/bin/Debug/net8.0/UserManagement.Domain.dll
+/Users/jefter/Documents/Lab/API/UserManagement/UserManagement.Infrastructure/bin/Debug/net8.0/UserManagement.Domain.pdb
+/Users/jefter/Documents/Lab/API/UserManagement/UserManagement.Infrastructure/obj/Debug/net8.0/UserMana.ED8CE3B0.Up2Date
+/Users/jefter/Documents/Lab/API/UserManagement/UserManagement.Infrastructure/obj/Debug/net8.0/UserManagement.Infrastructure.dll
+/Users/jefter/Documents/Lab/API/UserManagement/UserManagement.Infrastructure/obj/Debug/net8.0/refint/UserManagement.Infrastructure.dll
+/Users/jefter/Documents/Lab/API/UserManagement/UserManagement.Infrastructure/obj/Debug/net8.0/UserManagement.Infrastructure.pdb
+/Users/jefter/Documents/Lab/API/UserManagement/UserManagement.Infrastructure/obj/Debug/net8.0/ref/UserManagement.Infrastructure.dll
